@@ -1,0 +1,52 @@
+#root {
+  width: 100%;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #0f0c29 0%, #302b63 50%, #24243e 100%) !important;
+  padding: 0 24px;
+  height: 64px;
+}
+
+.app-header .ant-typography {
+  color: #00d4ff !important;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.app-header .ant-btn-primary {
+  background: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%);
+  border: none;
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.4);
+}
+
+.app-header .ant-btn-primary:hover {
+  background: linear-gradient(135deg, #00e5ff 0%, #00aaff 100%);
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.6);
+}
+
+.app-header .ant-btn-primary:disabled {
+  background: #444;
+  box-shadow: none;
+}
+
+.app-main {
+  height: calc(100vh - 64px);
+  background: #0a0a1a;
+}
+
+.control-sider {
+  background: linear-gradient(180deg, #1a1a2e 0%, #0f0c29 100%) !important;
+  border-right: 1px solid rgba(0, 212, 255, 0.2);
+  overflow-y: auto;
+}
+
+.preview-content {
+  background: #0a0a1a;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

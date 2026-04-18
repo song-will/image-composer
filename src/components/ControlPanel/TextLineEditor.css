@@ -1,0 +1,15 @@
+.text-line-editor {
+  padding: 0;
+}
+
+.text-line-editor .ant-collapse {
+  background: transparent;
+}
+
+.text-line-editor .ant-collapse-header {
+  font-weight: 500;
+}
+
+.text-line-editor .ant-form-item {
+  margin-bottom: 8px;
+}

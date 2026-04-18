@@ -1,0 +1,60 @@
+<h2>快捷操作栏</h2>
+<p class="subtitle">选中文字时，右侧显示哪些快捷操作？</p>
+
+<div class="options">
+  <div class="option" data-choice="compact" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>精简快捷栏</h3>
+      <p>字号、颜色、描边、阴影等常用参数一键调整</p>
+    </div>
+  </div>
+  <div class="option" data-choice="floating" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>悬浮工具条</h3>
+      <p>像 Figma 一样，选中文字时在画布上直接弹出工具条</p>
+    </div>
+  </div>
+</div>
+
+<div class="mockup" style="margin-top: 24px">
+  <div class="mockup-header">方案 A：右侧快捷栏</div>
+  <div class="mockup-body">
+    <div style="display:flex;gap:4px;height:240px;">
+      <div style="width:140px;background:#2a2a3a;padding:12px;">
+        <div style="font-size:11px;color:#00d4ff;margin-bottom:8px;">📷 相册</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
+          <div style="aspect-ratio:1;background:linear-gradient(135deg,#667eea,#764ba2);border-radius:4px;border:2px solid #00d4ff;"></div>
+          <div style="aspect-ratio:1;background:#3a3a4a;border-radius:4px;"></div>
+          <div style="aspect-ratio:1;background:#3a3a4a;border-radius:4px;"></div>
+          <div style="aspect-ratio:1;background:#3a3a4a;border-radius:4px;"></div>
+        </div>
+      </div>
+      <div style="flex:1;background:#1a1a2a;position:relative;display:flex;align-items:center;justify-content:center;">
+        <div style="width:180px;height:130px;background:linear-gradient(135deg,#667eea,#764ba2);border-radius:8px;position:relative;">
+          <div style="position:absolute;top:30px;left:20px;color:#fff;font-size:18px;font-weight:500;">I Love You</div>
+        </div>
+      </div>
+      <div style="width:180px;background:#2a2a3a;padding:12px;">
+        <div style="font-size:11px;color:#00d4ff;margin-bottom:12px;">✏️ 选中文字</div>
+        <div style="display:flex;gap:6px;margin-bottom:12px;">
+          <div style="width:28px;height:28px;background:#00d4ff20;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;">A+</div>
+          <div style="width:28px;height:28px;background:#00d4ff20;border-radius:4px;display:flex;align-items:center;justify-content:center;">
+            <div style="width:16px;height:16px;background:#fff;border-radius:2px;"></div>
+          </div>
+          <div style="width:28px;height:28px;background:#00d4ff20;border-radius:4px;display:flex;align-items:center;justify-content:center;border:1px solid #00d4ff40;"></div>
+        </div>
+        <div style="font-size:10px;color:#666;margin-bottom:8px;">字号</div>
+        <div style="height:4px;background:#3a3a4a;border-radius:2px;margin-bottom:12px;position:relative;">
+          <div style="position:absolute;left:30%;top:-4px;width:12px;height:12px;background:#00d4ff;border-radius:50%;"></div>
+          <div style="position:absolute;left:30%;top:0;width:30%;height:100%;background:#00d4ff;border-radius:2px;"></div>
+        </div>
+        <div style="font-size:10px;color:#666;margin-bottom:8px;">描边</div>
+        <div style="height:4px;background:#3a3a4a;border-radius:2px;">
+          <div style="width:20%;height:100%;background:#00d4ff;border-radius:2px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,41 @@
+<h2>整体界面布局</h2>
+<p class="subtitle">推荐方案 A，最大化画布区域，拖拽式编辑</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>方案 A：画布优先 + 悬浮面板</h3>
+      <p>左侧缩略图选择 → 中间大面积画布 → 右侧悬浮工具栏</p>
+    </div>
+  </div>
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>方案 B：底部抽屉</h3>
+      <p>画布最大化，底部抽屉式面板，参数展开时占用空间小</p>
+    </div>
+  </div>
+</div>
+
+<div class="mockup" style="margin-top: 24px">
+  <div class="mockup-header">方案 A 布局示意</div>
+  <div class="mockup-body">
+    <div style="display:flex;height:320px;gap:4px;">
+      <div style="width:120px;background:#2a2a3a;padding:12px;display:flex;flex-direction:column;gap:8px;">
+        <div style="height:60px;background:#3a3a4a;border-radius:4px;"></div>
+        <div style="height:60px;background:#3a3a4a;border-radius:4px;"></div>
+        <div style="height:60px;background:#3a3a4a;border-radius:4px;"></div>
+      </div>
+      <div style="flex:1;background:#1a1a2a;position:relative;display:flex;align-items:center;justify-content:center;">
+        <div style="width:200px;height:140px;background:linear-gradient(135deg,#667eea,#764ba2);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;">背景图</div>
+        <div style="position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#00d4ff;padding:8px 16px;border-radius:20px;color:#000;font-size:12px;font-weight:500;">+ 添加文案</div>
+      </div>
+      <div style="width:200px;background:#2a2a3a;padding:12px;">
+        <div style="color:#00d4ff;font-size:12px;margin-bottom:12px;">📝 文案列表</div>
+        <div style="background:#00d4ff20;padding:8px;border-radius:4px;margin-bottom:8px;font-size:11px;">第一行文案</div>
+        <div style="background:#00d4ff10;padding:8px;border-radius:4px;font-size:11px;color:#666;">+ 添加新行</div>
+      </div>
+    </div>
+  </div>
+</div>
